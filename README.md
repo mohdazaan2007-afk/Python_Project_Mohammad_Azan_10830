@@ -1,1 +1,1 @@
-# Python_Project_Mohammad_Azan_10830
+# Python Programming Practical Assignment **Name:** Mohammad Azan **Roll Number:** RU-25-10830 ## Questions Attempted | Unit | Topic | Questions | |------|------------------------------------|-----------| | 1 | Python Fundamentals, Strings & Tuples | 1.1, 1.2 | | 2 | Collections, Modules & Functions | 2.1, 2.2 | | 3 | Object-Oriented Programming | 3.1, 3.2 | | 4 | File Handling & NumPy | 4.1, 4.2 | | 5 | Pandas & Matplotlib | 5.1, 5.2 | # Python_project_Mohammad_Azan_10830 # Python_project_Mohammad_Azan_1030
