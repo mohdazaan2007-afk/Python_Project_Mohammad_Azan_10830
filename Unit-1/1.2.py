@@ -1,5 +1,5 @@
-# Name        : Om Mishra
-# Roll Number : RU-25-10930
+# Name        : Mohammad Azan
+# Roll Number : RU-25-10830
 # Unit        : 1
 # Question    : 1.2 - Text Forensics & Password Policy Auditor
 
